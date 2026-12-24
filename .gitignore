@@ -1,0 +1,9 @@
+node_modules/
+# built by wasm/build.sh
+wasm/out/
+# built by phone/build-app.sh
+phone/out/
+# built by react-native-pq/build.sh
+react-native-pq/lib/
+react-native-pq/vendor/
+react-native-pq/ios/pq_native.h

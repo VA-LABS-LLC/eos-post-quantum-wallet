@@ -1,0 +1,15 @@
+{
+  "name": "pq-wallet-test",
+  "version": "0.0.0",
+  "private": true,
+  "main": "index.js",
+  "dependencies": {
+    "@noble/hashes": "*",
+    "@noble/post-quantum": "*",
+    "@wharfkit/antelope": "*",
+    "@wharfkit/session": "*",
+    "react": "*",
+    "react-native": "*",
+    "react-native-pq-prototype": "*"
+  }
+}

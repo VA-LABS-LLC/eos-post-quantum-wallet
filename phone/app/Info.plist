@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.pqsign.test</string>
+<key>CFBundleName</key><string>PQSign</string>
+<key>CFBundleDisplayName</key><string>PQ 签名测试</string>
+<key>CFBundleExecutable</key><string>PQSign</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>MinimumOSVersion</key><string>15.1</string>
+<key>UIDeviceFamily</key><array><integer>1</integer></array>
+<key>LSRequiresIPhoneOS</key><true/>
+<key>UILaunchScreen</key><dict/>
+<key>UIFileSharingEnabled</key><true/>
+</dict></plist>

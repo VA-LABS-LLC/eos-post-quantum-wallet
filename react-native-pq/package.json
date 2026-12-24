@@ -1,0 +1,22 @@
+{
+  "name": "react-native-pq-prototype",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Post-quantum account keys for React Native wallets: native signatures and a key store (prototype, iOS only)",
+  "main": "src/index.js",
+  "react-native": "src/index.js",
+  "codegenConfig": {
+    "name": "PqKeysSpec",
+    "type": "modules",
+    "jsSrcsDir": "src",
+    "ios": {"modulesProvider": {"PqKeys": "PqKeys"}}
+  },
+  "peerDependencies": {
+    "@noble/hashes": "*",
+    "@noble/post-quantum": "0.8.0",
+    "@wharfkit/antelope": "4.0.2",
+    "@wharfkit/session": "4.0.2",
+    "react-native": "*"
+  }
+}

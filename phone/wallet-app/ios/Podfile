@@ -1,0 +1,10 @@
+source ENV['SPECS']
+require File.join(File.dirname(`node --print "require.resolve('react-native/package.json')"`), "scripts/react_native_pods")
+platform :ios, min_ios_version_supported
+prepare_react_native_project!
+target 'PQWallet' do
+  # linked the way an Expo wallet links its modules
+  config = use_native_modules!(['node', '--no-warnings', '--eval', "require('expo/bin/autolinking')", 'expo-modules-autolinking', 'react-native-config', '--json', '--platform', 'ios'])
+  use_react_native!(:path => config[:reactNativePath], :app_path => "#{Pod::Config.instance.installation_root}/..")
+  post_install { |installer| react_native_post_install(installer, config[:reactNativePath], :mac_catalyst_enabled => false) }
+end
